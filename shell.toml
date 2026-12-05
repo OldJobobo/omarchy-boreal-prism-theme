@@ -1,0 +1,146 @@
+# Boreal Prism — Spectral Field Kit / Filter Glass
+# Theme-only visual treatment. Runtime layout remains QML/shell-structure owned.
+
+[bar]
+background = "#071019"
+background-alpha = 0.97
+text = "#dbe8e8"
+active = "#d7bd72"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 30
+
+[hyprland]
+active-border = "#4fbeb7 #a8bec9 #9279d4 38deg"
+active-border-foreground = "#72d9d0 #eef5f2 #b29aed 38deg"
+
+[controls]
+normal-color = "#dbe8e8"
+normal-fill-alpha = 0.03
+normal-border = "#60798a"
+normal-border-width = 1
+normal-border-alpha = 0.62
+hover-cursor-color = "#fffaf5"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "#4fbeb7"
+hover-cursor-border-width = 2
+hover-cursor-border-alpha = 0.92
+focus-color = "#fffaf5"
+focus-fill-alpha = 0.12
+focus-border = "hyprland.active-border"
+focus-border-width = 2
+focus-border-alpha = 1.0
+selected-color = "#b29aed"
+selected-fill-alpha = 0.20
+selected-border = "#d7bd72"
+selected-border-width = 2
+selected-border-alpha = 0.90
+pressed-fill-alpha = 0.28
+selection-fill-alpha = 0.46
+
+[spacing]
+scale = 0.95
+scale-with-font = true
+control-height = 29
+popup-row-height = 31
+panel-gap = 10
+panel-padding = 14
+popup-padding = 12
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+heading = 15
+
+[popups]
+background = "#0d1b27"
+background-alpha = 0.98
+text = "#dbe8e8"
+border = "#4fbeb7"
+border-alpha = 0.92
+border-width = 1
+
+[tooltip]
+background = "#0d1b27"
+background-alpha = 0.99
+text = "#dbe8e8"
+border = "#60798a"
+border-alpha = 0.90
+
+[notifications]
+background = "#0d1b27"
+background-alpha = 0.98
+text = "#dbe8e8"
+border = "#9279d4"
+border-alpha = 0.96
+border-width = 2
+countdown = "#d7bd72"
+
+[launcher]
+background = "#0d1b27"
+background-alpha = 0.97
+text = "#dbe8e8"
+border = "#4fbeb7"
+border-alpha = 0.98
+border-width = 2
+scrim = "#071019"
+scrim-alpha = 0.34
+selected-background = "#3f3762"
+selected-background-alpha = 1.0
+selected-text = "#eef5f2"
+selected-border = "#d7bd72"
+selected-border-alpha = 0.94
+selected-border-width = 2
+
+[menu]
+background = "#0d1b27"
+background-alpha = 0.98
+text = "#dbe8e8"
+border = "#9279d4"
+border-alpha = 0.98
+border-width = 2
+scrim = "#071019"
+scrim-alpha = 0.34
+selected-background = "#3f3762"
+selected-background-alpha = 1.0
+selected-text = "#eef5f2"
+selected-border = "#4fbeb7"
+selected-border-alpha = 0.96
+selected-border-width = 2
+
+[polkit]
+background = "#0d1b27"
+background-alpha = 0.99
+text = "#dbe8e8"
+text-error = "#e16f92"
+border = "#9279d4"
+border-error = "#e16f92"
+border-alpha = 1.0
+scrim = "#071019"
+scrim-alpha = 0.42
+accent = "#4fbeb7"
+
+[lock]
+background = "#071019"
+background-alpha = 0.97
+text = "#dbe8e8"
+placeholder = "#a8bec9"
+text-error = "#e16f92"
+border = "#60798a"
+border-active = "hyprland.active-border"
+border-error = "#e16f92"
+border-alpha = 1.0
+selection = "#3f3762"
+selection-alpha = 0.62
+
+[image-picker]
+scrim = "#071019"
+scrim-alpha = 0.34
+text = "#dbe8e8"
+selected-border = "#d7bd72"
+selected-border-alpha = 1.0
+unselected-border = "#60798a"
+unselected-border-alpha = 0.75

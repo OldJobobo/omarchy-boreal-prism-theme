@@ -1,0 +1,87 @@
+@define-color accent_color #4fbeb7;
+@define-color accent_bg_color #3f3762;
+@define-color accent_fg_color #eef5f2;
+@define-color window_bg_color #071019;
+@define-color window_fg_color #dbe8e8;
+@define-color view_bg_color #03090e;
+@define-color view_fg_color #dbe8e8;
+@define-color headerbar_bg_color #0d1b27;
+@define-color headerbar_fg_color #eef5f2;
+@define-color headerbar_border_color #60798a;
+@define-color card_bg_color #0d1b27;
+@define-color card_fg_color #dbe8e8;
+@define-color popover_bg_color #0d1b27;
+@define-color popover_fg_color #dbe8e8;
+@define-color dialog_bg_color #071019;
+@define-color dialog_fg_color #dbe8e8;
+@define-color destructive_bg_color #c4557a;
+@define-color destructive_fg_color #071019;
+@define-color success_bg_color #70a58a;
+@define-color success_fg_color #071019;
+@define-color warning_bg_color #d7bd72;
+@define-color warning_fg_color #071019;
+@define-color error_bg_color #c4557a;
+@define-color error_fg_color #071019;
+
+window,
+dialog,
+.background {
+  background-color: @window_bg_color;
+  color: @window_fg_color;
+}
+
+headerbar,
+.titlebar {
+  background-color: @headerbar_bg_color;
+  color: @headerbar_fg_color;
+  border-bottom: 1px solid alpha(@headerbar_border_color, 0.65);
+  box-shadow: none;
+}
+
+button {
+  border-radius: 6px;
+  border: 1px solid alpha(#60798a, 0.62);
+  background: #0d1b27;
+  color: #dbe8e8;
+  box-shadow: none;
+}
+
+button:hover {
+  border-color: #4fbeb7;
+  background: alpha(#4fbeb7, 0.12);
+}
+
+button:active,
+button:checked,
+selection {
+  background: #3f3762;
+  color: #eef5f2;
+  border-color: #d7bd72;
+}
+
+entry,
+textview,
+.view {
+  background-color: #03090e;
+  color: #dbe8e8;
+  border-color: alpha(#60798a, 0.7);
+}
+
+entry:focus,
+.view:focus {
+  border-color: #4fbeb7;
+  box-shadow: 0 0 0 1px #4fbeb7;
+}
+
+popover,
+menu,
+.menu {
+  background-color: #0d1b27;
+  color: #dbe8e8;
+  border: 1px solid alpha(#60798a, 0.75);
+  border-radius: 6px;
+}
+
+*:disabled {
+  color: #a8bec9;
+}

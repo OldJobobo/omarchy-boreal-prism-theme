@@ -1,0 +1,36 @@
+system: "base24"
+name: "Boreal Prism"
+slug: "boreal-prism"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- polar bench / frost diffuser ramp ---
+  base00: "#071019" # Polar Bench    - default background
+  base01: "#0D1B27" # Smoked Housing - lighter background
+  base02: "#3F3762" # Filter Violet  - selection background
+  base03: "#60798A" # Etched Scale   - comments / muted text
+  base04: "#A8BEC9" # Diffuser Glass - dark foreground
+  base05: "#DBE8E8" # Frost Text     - default foreground
+  base06: "#EEF5F2" # Pale Frost     - light foreground
+  base07: "#FFFAF5" # Prism White    - brightest foreground
+
+  # --- spectral field kit accents ---
+  base08: "#C4557A" # Berry Marker   - red / error
+  base09: "#D78B6B" # Copper Glass   - orange / specimen
+  base0A: "#D7BD72" # Field Amber    - yellow / warning
+  base0B: "#70A58A" # Arctic Lichen  - green
+  base0C: "#5D91CF" # Optical Blue   - cyan
+  base0D: "#4FBEB7" # Refract Aqua   - blue / accent
+  base0E: "#9279D4" # Dichroic Glass - purple
+  base0F: "#8B6574" # Rose Shadow    - brown / special
+
+  # --- base24 extension ---
+  base10: "#03090E" # Deep Bench     - darker background
+  base11: "#010406" # Black Glass    - darkest background
+  base12: "#E16F92" # Bright Berry   - bright red
+  base13: "#EAD48B" # Lantern Gold   - bright yellow
+  base14: "#8CC6A3" # New Lichen     - bright green
+  base15: "#78AFE8" # Lit Blue       - bright cyan
+  base16: "#72D9D0" # Lit Aqua       - bright blue
+  base17: "#B29AED" # Pale Filter    - bright purple
